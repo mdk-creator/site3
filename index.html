@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Мкоян Луиза — Школа по Латинской Америке 2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.16/index.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.0.16/index.min.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #ffffff;
+    color: #1a1a1a;
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  /* Header */
+  header {
+    padding: 4rem 0 3rem;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  .name-block h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.75rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #111;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+  }
+  .name-block .subtitle {
+    font-size: 1.05rem;
+    color: #555;
+    font-weight: 400;
+  }
+  .contact-block {
+    text-align: right;
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.8;
+  }
+  .contact-block a {
+    color: #1a1a1a;
+    text-decoration: none;
+    border-bottom: 1px solid #ccc;
+    transition: border-color 0.2s;
+  }
+  .contact-block a:hover { border-color: #1a1a1a; }
+  .purpose {
+    padding: 1.5rem 0 0;
+    font-size: 0.95rem;
+    color: #555;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .purpose strong {
+    color: #1a1a1a;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 1rem;
+  }
+
+  /* Sections */
+  section {
+    padding: 3.5rem 0;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 1.75rem;
+    letter-spacing: -0.3px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 0.25rem;
+  }
+  p { margin-bottom: 1rem; color: #333; }
+  p:last-child { margin-bottom: 0; }
+
+  /* About */
+  .about p {
+    font-size: 1.02rem;
+    line-height: 1.75;
+    color: #2a2a2a;
+  }
+
+  /* Education */
+  .edu-item {
+    padding: 1.25rem 0;
+    border-top: 1px solid #f0f0f0;
+  }
+  .edu-item:first-of-type { border-top: none; padding-top: 0; }
+  .edu-meta {
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 0.35rem;
+    letter-spacing: 0.3px;
+  }
+  .edu-item p {
+    color: #444;
+    font-size: 0.95rem;
+    margin-top: 0.35rem;
+  }
+
+  /* Experience */
+  .exp-item {
+    padding: 1.75rem 0;
+    border-top: 1px solid #f0f0f0;
+  }
+  .exp-item:first-of-type { border-top: none; padding-top: 0; }
+  .exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .exp-period {
+    font-size: 0.85rem;
+    color: #777;
+    font-variant-numeric: tabular-nums;
+  }
+  .exp-role {
+    font-size: 0.95rem;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 1rem;
+  }
+  .exp-item ul {
+    list-style: none;
+    padding: 0;
+  }
+  .exp-item ul li {
+    position: relative;
+    padding-left: 1.25rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.6;
+  }
+  .exp-item ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: #999;
+  }
+  .exp-achievements {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed #e5e5e5;
+  }
+  .exp-achievements .label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+
+  /* Activities list */
+  .activities {
+    list-style: none;
+    padding: 0;
+  }
+  .activities li {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 1.5rem;
+    padding: 1rem 0;
+    border-top: 1px solid #f0f0f0;
+    align-items: baseline;
+  }
+  .activities li:first-child { border-top: none; padding-top: 0; }
+  .act-date {
+    font-size: 0.85rem;
+    color: #777;
+    font-variant-numeric: tabular-nums;
+  }
+  .act-title {
+    font-size: 0.98rem;
+    color: #1a1a1a;
+  }
+  .act-title .role-tag {
+    display: inline-block;
+    margin-left: 0.5rem;
+    font-size: 0.8rem;
+    color: #666;
+    font-style: italic;
+  }
+
+  /* Skills */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem 2.5rem;
+  }
+  .skill-item h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 0.35rem;
+  }
+  .skill-item p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  /* Motivation */
+  .motivation p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #2a2a2a;
+    margin-bottom: 1.25rem;
+  }
+
+  /* Footer */
+  footer {
+    padding: 2.5rem 0;
+    border-top: 1px solid #e5e5e5;
+    font-size: 0.85rem;
+    color: #888;
+    text-align: center;
+  }
+  footer p { margin: 0; }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .container { padding: 0 1.25rem; }
+    header { padding: 2.5rem 0 2rem; }
+    .name-block h1 { font-size: 2rem; }
+    .header-top { flex-direction: column; gap: 1.5rem; }
+    .contact-block { text-align: left; }
+    .activities li { grid-template-columns: 1fr; gap: 0.25rem; }
+    .skills-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    section { padding: 2.5rem 0; }
+    h2 { font-size: 1.35rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-top">
+      <div class="name-block">
+        <h1>Мкоян Луиза</h1>
+        <div class="subtitle">Студентка РАНХиГС · направление «Финансовый контроль и государственный аудит»</div>
+      </div>
+      <div class="contact-block">
+        <div>Москва, Россия</div>
+        <div><a href="tel:+79135813399">+7 (913) 581-33-99</a></div>
+        <div><a href="mailto:Mkoyan07@inbox.ru">Mkoyan07@inbox.ru</a></div>
+      </div>
+    </div>
+    <div class="purpose">
+      Заявка на участие в программе <strong>«Школа по Латинской Америке — 2026»</strong><br>
+      Фонд Горчакова · Волгоград · 24–28 августа 2026
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>Обо мне</h2>
+    <p>
+      Студентка первого курса Президентской академии РАНХиГС, факультет «Государственное управление экономикой». 
+      Имею более трёх лет практического опыта в смежных с финансами областях: аналитическая работа, 
+      ведение отчётности, управление клиентским сервисом и координация команд.
+    </p>
+    <p>
+      Окончила школу с отличием (золотая медаль), призёр перечневых олимпиад по политологии и философии. 
+      В 2023–2024 учебном году — Президент школьного самоуправления: руководила командой из 25 человек, 
+      организовала более 10 мероприятий с вовлечённостью свыше 80% учащихся, инициировала три социальных 
+      проекта, получивших поддержку на городском уровне.
+    </p>
+    <p>
+      Интересуюсь международными отношениями, торгово-экономическим взаимодействием России с регионами 
+      Латинской Америки и ролью науки, культуры и образования в формировании образа России за рубежом.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Образование</h2>
+    <div class="edu-item">
+      <div class="edu-meta">2025 — настоящее время</div>
+      <h3>Президентская академия РАНХиГС, Москва</h3>
+      <p>Факультет государственного управления экономикой. Направление: «Финансовый контроль и государственный аудит». 1 курс.</p>
+    </div>
+    <div class="edu-item">
+      <div class="edu-meta">Дополнительное образование</div>
+      <h3>Курс «Госстарт. Код лидера: алгоритмы решений»</h3>
+      <p>Программа развития лидерских компетенций для молодых специалистов.</p>
+    </div>
+    <div class="edu-item">
+      <div class="edu-meta">Школьное образование</div>
+      <h3>Средняя общеобразовательная школа</h3>
+      <p>Окончание с отличием, золотая медаль. Призёр перечневых олимпиад по политологии и философии.</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Опыт работы</h2>
+
+    <div class="exp-item">
+      <div class="exp-header">
+        <h3>TESLER, сеть салонов красоты · Красноярск</h3>
+        <span class="exp-period">05.2024 — 08.2025</span>
+      </div>
+      <div class="exp-role">Администратор</div>
+      <ul>
+        <li>Консультирование гостей, подбор и продажа услуг, ведение ежедневной финансовой отчётности.</li>
+        <li>Приём и координация записей клиентов, оптимизация графика работы мастеров.</li>
+        <li>Учёт продаж, движение товаров, контроль кассовой дисциплины.</li>
+        <li>Разрешение спорных ситуаций, поддержание клиентской лояльности.</li>
+      </ul>
+      <div class="exp-achievements">
+        <div class="label">Результаты</div>
+        <ul>
+          <li>Абсолютный рекорд по продажам за историю салона — превышение плановых показателей на 40%.</li>
+          <li>Ставка выше средней на 25% за счёт увеличения среднего чека.</li>
+          <li>Внедрена система учёта товаров, сократившая время отчётности на 30%.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-header">
+        <h3>VG fashion room, шоурум · Красноярск</h3>
+        <span class="exp-period">01.2023 — 06.2024</span>
+      </div>
+      <div class="exp-role">Консультант по стилю и продажам</div>
+      <ul>
+        <li>Персональный подбор образов, стилевое консультирование, полное сопровождение покупки.</li>
+        <li>Анализ предпочтений целевой аудитории, формирование товарных рекомендаций.</li>
+        <li>Разработка концепций витрин, работа с возражениями, кросс-селлинг.</li>
+      </ul>
+      <div class="exp-achievements">
+        <div class="label">Результаты</div>
+        <ul>
+          <li>Рекорд продаж зимней коллекции за всё время работы шоурума.</li>
+          <li>Систематическое превышение плановых показателей по среднему чеку и конверсии.</li>
+          <li>Увеличение выручки на аксессуарах на 25% за счёт инструментов кросс-селлинга.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-header">
+        <h3>ООО «Арт-строй» · Нижний Новгород</h3>
+        <span class="exp-period">08.2023 — 11.2023</span>
+      </div>
+      <div class="exp-role">Бизнес-ассистент (удалённо)</div>
+      <ul>
+        <li>Подбор и проверка бригадиров для отделочных работ на трёх объектах.</li>
+        <li>Привлечение клиентов через холодные звонки и презентации услуг.</li>
+        <li>Полная реализация проектов: от поиска заказчиков до сдачи объектов.</li>
+        <li>Составление коммерческих презентаций, ведение документации.</li>
+      </ul>
+      <div class="exp-achievements">
+        <div class="label">Результаты</div>
+        <ul>
+          <li>Реализовано 3 объекта «под ключ».</li>
+          <li>Разработаны шаблоны презентаций, ускорившие подготовку коммерческих предложений на 20%.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section>
+    <h2>Общественная и образовательная активность</h2>
+    <ul class="activities">
+      <li>
+        <span class="act-date">Март 2026</span>
+        <span class="act-title">Форум семейных династий <span class="role-tag">— организатор</span></span>
+      </li>
+      <li>
+        <span class="act-date">01.03.2026</span>
+        <span class="act-title">Шахматный турнир имени В.И. Долгих <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">2026</span>
+        <span class="act-title">Курс «Госстарт. Код лидера: алгоритмы решений» <span class="role-tag">— слушатель</span></span>
+      </li>
+      <li>
+        <span class="act-date">25.01.2026</span>
+        <span class="act-title">День единого студенчества (Росмолодёжь, «Твой Ход», «Россия — страна возможностей») <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">23.01.2026</span>
+        <span class="act-title">Форум «Знание. Государство» <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">15.12.2025</span>
+        <span class="act-title">Форум университетской социологии <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">Ноябрь 2025</span>
+        <span class="act-title">Премия «Главбух года» — конкурс «Лучший студент» <span class="role-tag">— финалист</span></span>
+      </li>
+      <li>
+        <span class="act-date">2025</span>
+        <span class="act-title">Молодёжная премия «Шум» <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">2025</span>
+        <span class="act-title">Трек «Открываю» платформы «Твой Ход» <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">2025</span>
+        <span class="act-title">Кейс-чемпионат «Я в деле» <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">17.10.2025</span>
+        <span class="act-title">Российская энергетическая неделя (при поддержке Росконгресса) <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">19.09.2025</span>
+        <span class="act-title">Открытый диалог с В. Верхошинским при участии А. Комиссарова <span class="role-tag">— участник</span></span>
+      </li>
+      <li>
+        <span class="act-date">2018</span>
+        <span class="act-title">Чемпионат Европы по хип-хопу (командный зачёт, Дюссельдорф, UDO) <span class="role-tag">— чемпион</span></span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Компетенции</h2>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <h4>Финансовая аналитика</h4>
+        <p>Ведение отчётности, контроль кассовой дисциплины, работа с KPI и плановыми показателями.</p>
+      </div>
+      <div class="skill-item">
+        <h4>Работа с данными</h4>
+        <p>Excel, Google Таблицы — сбор, обработка, визуализация данных, формирование отчётов.</p>
+      </div>
+      <div class="skill-item">
+        <h4>Управление командой</h4>
+        <p>Координация коллектива до 25 человек, постановка задач, проведение стратегических сессий.</p>
+      </div>
+      <div class="skill-item">
+        <h4>Проектная деятельность</h4>
+        <p>Реализация проектов полного цикла — от идеи до результата. Оптимизация процессов на 20–30%.</p>
+      </div>
+      <div class="skill-item">
+        <h4>Коммуникации</h4>
+        <p>Работа с клиентами, подрядчиками, партнёрами. Публичные выступления, деловая переписка.</p>
+      </div>
+      <div class="skill-item">
+        <h4>Инструменты</h4>
+        <p>MS Office (Word, Excel), Google Workspace, CapCut, системы учёта и CRM.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOTIVATION -->
+  <section class="motivation">
+    <h2>Мотивация участия</h2>
+    <p>
+      Тема программы — «Россия и Латинская Америка: в поиске новых решений» — соответствует 
+      моему профессиональному и научному интересу. Обучение на направлении «Финансовый контроль 
+      и государственный аудит» формирует у меня понимание механизмов торгово-экономического 
+      взаимодействия, которые могут быть применены для анализа российско-латиноамериканского 
+      партнёрства в условиях трансформации глобальных рынков.
+    </p>
+    <p>
+      Особый интерес представляет вопрос формирования образа России в странах региона через науку, 
+      культуру и образование. Этот аспект находится на пересечении государственного управления, 
+      публичной дипломатии и экономики — именно тех областей, в которых я планирую развиваться.
+    </p>
+    <p>
+      Мой опыт руководства школьным самоуправлением, реализации социальных проектов и участия 
+      в федеральных форумах («Российская энергетическая неделя», «Знание. Государство», 
+      «Твой Ход») сформировал навык работы в интенсивной дискуссионной среде. Участие в «Школе» 
+      позволит мне углубить экспертизу под руководством ведущих экспертов, в том числе 
+      директора Института Латинской Америки РАН Д. Розенталя, и внести вклад в работу 
+      круглых столов и панельных дискуссий.
+    </p>
+    <p>
+      Готова к интенсивной учебной нагрузке, активной работе в группе и представлению 
+      собственного эссе по теме программы.
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2026 · Мкоян Луиза · Заявка на участие в «Школе по Латинской Америке — 2026»</p>
+    <p>Фонд Горчакова · Институт Латинской Америки РАН · ВолГУ</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
